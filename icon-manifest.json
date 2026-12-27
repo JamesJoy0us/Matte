@@ -1,0 +1,552 @@
+[
+  {
+    "file": "icons/phone.png",
+    "row": 1,
+    "column": 1
+  },
+  {
+    "file": "icons/messages.png",
+    "row": 1,
+    "column": 2
+  },
+  {
+    "file": "icons/gmail.png",
+    "row": 1,
+    "column": 3
+  },
+  {
+    "file": "icons/chrome.png",
+    "row": 1,
+    "column": 4
+  },
+  {
+    "file": "icons/camera.png",
+    "row": 1,
+    "column": 5
+  },
+  {
+    "file": "icons/google_photos.png",
+    "row": 1,
+    "column": 6
+  },
+  {
+    "file": "icons/youtube.png",
+    "row": 1,
+    "column": 7
+  },
+  {
+    "file": "icons/play_store.png",
+    "row": 1,
+    "column": 8
+  },
+  {
+    "file": "icons/google_maps.png",
+    "row": 1,
+    "column": 9
+  },
+  {
+    "file": "icons/google_drive.png",
+    "row": 1,
+    "column": 10
+  },
+  {
+    "file": "icons/spotify.png",
+    "row": 1,
+    "column": 11
+  },
+  {
+    "file": "icons/discord.png",
+    "row": 2,
+    "column": 1
+  },
+  {
+    "file": "icons/reddit.png",
+    "row": 2,
+    "column": 2
+  },
+  {
+    "file": "icons/x.png",
+    "row": 2,
+    "column": 3
+  },
+  {
+    "file": "icons/whatsapp.png",
+    "row": 2,
+    "column": 4
+  },
+  {
+    "file": "icons/messenger.png",
+    "row": 2,
+    "column": 5
+  },
+  {
+    "file": "icons/tiktok.png",
+    "row": 2,
+    "column": 6
+  },
+  {
+    "file": "icons/snapchat.png",
+    "row": 2,
+    "column": 7
+  },
+  {
+    "file": "icons/pinterest.png",
+    "row": 2,
+    "column": 8
+  },
+  {
+    "file": "icons/instagram.png",
+    "row": 2,
+    "column": 9
+  },
+  {
+    "file": "icons/facebook.png",
+    "row": 2,
+    "column": 10
+  },
+  {
+    "file": "icons/microsoft_teams.png",
+    "row": 2,
+    "column": 11
+  },
+  {
+    "file": "icons/amazon.png",
+    "row": 3,
+    "column": 1
+  },
+  {
+    "file": "icons/ebay.png",
+    "row": 3,
+    "column": 2
+  },
+  {
+    "file": "icons/walmart.png",
+    "row": 3,
+    "column": 3
+  },
+  {
+    "file": "icons/shopping_tag.png",
+    "row": 3,
+    "column": 4
+  },
+  {
+    "file": "icons/paypal.png",
+    "row": 3,
+    "column": 5
+  },
+  {
+    "file": "icons/google_wallet.png",
+    "row": 3,
+    "column": 6
+  },
+  {
+    "file": "icons/venmo.png",
+    "row": 3,
+    "column": 7
+  },
+  {
+    "file": "icons/cash_app.png",
+    "row": 3,
+    "column": 8
+  },
+  {
+    "file": "icons/shoppers_stop.png",
+    "row": 3,
+    "column": 9
+  },
+  {
+    "file": "icons/temu.png",
+    "row": 3,
+    "column": 10
+  },
+  {
+    "file": "icons/etsy.png",
+    "row": 3,
+    "column": 11
+  },
+  {
+    "file": "icons/dropbox.png",
+    "row": 4,
+    "column": 1
+  },
+  {
+    "file": "icons/onedrive.png",
+    "row": 4,
+    "column": 2
+  },
+  {
+    "file": "icons/microsoft_365.png",
+    "row": 4,
+    "column": 3
+  },
+  {
+    "file": "icons/outlook.png",
+    "row": 4,
+    "column": 4
+  },
+  {
+    "file": "icons/onenote.png",
+    "row": 4,
+    "column": 5
+  },
+  {
+    "file": "icons/google_docs.png",
+    "row": 4,
+    "column": 6
+  },
+  {
+    "file": "icons/google_sheets.png",
+    "row": 4,
+    "column": 7
+  },
+  {
+    "file": "icons/google_slides.png",
+    "row": 4,
+    "column": 8
+  },
+  {
+    "file": "icons/google_meet.png",
+    "row": 4,
+    "column": 9
+  },
+  {
+    "file": "icons/zoom.png",
+    "row": 4,
+    "column": 10
+  },
+  {
+    "file": "icons/adobe_acrobat.png",
+    "row": 4,
+    "column": 11
+  },
+  {
+    "file": "icons/photoshop.png",
+    "row": 5,
+    "column": 1
+  },
+  {
+    "file": "icons/lightroom.png",
+    "row": 5,
+    "column": 2
+  },
+  {
+    "file": "icons/canva.png",
+    "row": 5,
+    "column": 3
+  },
+  {
+    "file": "icons/capcut.png",
+    "row": 5,
+    "column": 4
+  },
+  {
+    "file": "icons/picsart.png",
+    "row": 5,
+    "column": 5
+  },
+  {
+    "file": "icons/bluesky.png",
+    "row": 5,
+    "column": 6
+  },
+  {
+    "file": "icons/word.png",
+    "row": 5,
+    "column": 7
+  },
+  {
+    "file": "icons/vlc.png",
+    "row": 5,
+    "column": 8
+  },
+  {
+    "file": "icons/play_button.png",
+    "row": 5,
+    "column": 9
+  },
+  {
+    "file": "icons/twitch.png",
+    "row": 5,
+    "column": 10
+  },
+  {
+    "file": "icons/apple_tv.png",
+    "row": 5,
+    "column": 11
+  },
+  {
+    "file": "icons/youtube_music.png",
+    "row": 6,
+    "column": 1
+  },
+  {
+    "file": "icons/hulu.png",
+    "row": 6,
+    "column": 2
+  },
+  {
+    "file": "icons/disney_plus.png",
+    "row": 6,
+    "column": 3
+  },
+  {
+    "file": "icons/max.png",
+    "row": 6,
+    "column": 4
+  },
+  {
+    "file": "icons/peacock.png",
+    "row": 6,
+    "column": 5
+  },
+  {
+    "file": "icons/paramount_plus.png",
+    "row": 6,
+    "column": 6
+  },
+  {
+    "file": "icons/espn.png",
+    "row": 6,
+    "column": 7
+  },
+  {
+    "file": "icons/fox.png",
+    "row": 6,
+    "column": 8
+  },
+  {
+    "file": "icons/nfl.png",
+    "row": 6,
+    "column": 9
+  },
+  {
+    "file": "icons/prime_video.png",
+    "row": 6,
+    "column": 10
+  },
+  {
+    "file": "icons/netflix.png",
+    "row": 6,
+    "column": 11
+  },
+  {
+    "file": "icons/kindle.png",
+    "row": 7,
+    "column": 1
+  },
+  {
+    "file": "icons/audible.png",
+    "row": 7,
+    "column": 2
+  },
+  {
+    "file": "icons/iheartradio.png",
+    "row": 7,
+    "column": 3
+  },
+  {
+    "file": "icons/pandora.png",
+    "row": 7,
+    "column": 4
+  },
+  {
+    "file": "icons/shazam.png",
+    "row": 7,
+    "column": 5
+  },
+  {
+    "file": "icons/soundcloud.png",
+    "row": 7,
+    "column": 6
+  },
+  {
+    "file": "icons/tidal.png",
+    "row": 7,
+    "column": 7
+  },
+  {
+    "file": "icons/deezer.png",
+    "row": 7,
+    "column": 8
+  },
+  {
+    "file": "icons/youtube_play.png",
+    "row": 7,
+    "column": 9
+  },
+  {
+    "file": "icons/apple_music.png",
+    "row": 7,
+    "column": 10
+  },
+  {
+    "file": "icons/apple_podcasts.png",
+    "row": 7,
+    "column": 11
+  },
+  {
+    "file": "icons/settings.png",
+    "row": 8,
+    "column": 1
+  },
+  {
+    "file": "icons/files.png",
+    "row": 8,
+    "column": 2
+  },
+  {
+    "file": "icons/calculator.png",
+    "row": 8,
+    "column": 3
+  },
+  {
+    "file": "icons/clock.png",
+    "row": 8,
+    "column": 4
+  },
+  {
+    "file": "icons/calendar.png",
+    "row": 8,
+    "column": 5
+  },
+  {
+    "file": "icons/contacts.png",
+    "row": 8,
+    "column": 6
+  },
+  {
+    "file": "icons/weather.png",
+    "row": 8,
+    "column": 7
+  },
+  {
+    "file": "icons/navigation.png",
+    "row": 8,
+    "column": 8
+  },
+  {
+    "file": "icons/notes.png",
+    "row": 8,
+    "column": 9
+  },
+  {
+    "file": "icons/voice_recorder.png",
+    "row": 8,
+    "column": 10
+  },
+  {
+    "file": "icons/microphone.png",
+    "row": 8,
+    "column": 11
+  },
+  {
+    "file": "icons/google_lens.png",
+    "row": 9,
+    "column": 1
+  },
+  {
+    "file": "icons/qr_scanner.png",
+    "row": 9,
+    "column": 2
+  },
+  {
+    "file": "icons/google_translate.png",
+    "row": 9,
+    "column": 3
+  },
+  {
+    "file": "icons/google_duo.png",
+    "row": 9,
+    "column": 4
+  },
+  {
+    "file": "icons/fitness.png",
+    "row": 9,
+    "column": 5
+  },
+  {
+    "file": "icons/analytics.png",
+    "row": 9,
+    "column": 6
+  },
+  {
+    "file": "icons/google_fit.png",
+    "row": 9,
+    "column": 7
+  },
+  {
+    "file": "icons/google_wallet_alt.png",
+    "row": 9,
+    "column": 8
+  },
+  {
+    "file": "icons/google_home.png",
+    "row": 9,
+    "column": 9
+  },
+  {
+    "file": "icons/google_home_alt.png",
+    "row": 9,
+    "column": 10
+  },
+  {
+    "file": "icons/tips.png",
+    "row": 9,
+    "column": 11
+  },
+  {
+    "file": "icons/microsoft_copilot.png",
+    "row": 10,
+    "column": 1
+  },
+  {
+    "file": "icons/bank_of_america.png",
+    "row": 10,
+    "column": 2
+  },
+  {
+    "file": "icons/citi.png",
+    "row": 10,
+    "column": 3
+  },
+  {
+    "file": "icons/usaa.png",
+    "row": 10,
+    "column": 4
+  },
+  {
+    "file": "icons/wells_fargo.png",
+    "row": 10,
+    "column": 5
+  },
+  {
+    "file": "icons/robinhood.png",
+    "row": 10,
+    "column": 6
+  },
+  {
+    "file": "icons/zelle.png",
+    "row": 10,
+    "column": 7
+  },
+  {
+    "file": "icons/credit_karma.png",
+    "row": 10,
+    "column": 8
+  },
+  {
+    "file": "icons/paypal_business.png",
+    "row": 10,
+    "column": 9
+  },
+  {
+    "file": "icons/yelp.png",
+    "row": 10,
+    "column": 10
+  },
+  {
+    "file": "icons/microsoft.png",
+    "row": 10,
+    "column": 11
+  }
+]
